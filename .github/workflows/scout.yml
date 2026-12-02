@@ -1,0 +1,65 @@
+name: scout
+
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Runner info
+        run: |
+          echo "runner: $(uname -srm)"
+          echo "node: $(node -v)"
+          echo "time: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+      - name: Run scout
+        run: node sustain/scout.mjs
+
+      - name: Commit scout results
+        run: |
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add sustain/scout/ || true
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "scout: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Alert summary
+        if: always()
+        run: |
+          echo "## Scout Summary" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "Time: $(date -u +%Y-%m-%dT%H:%M:%SZ)" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          if [ -f sustain/scout/alerts.jsonl ]; then
+            echo "### Recent alerts" >> $GITHUB_STEP_SUMMARY
+            echo '```' >> $GITHUB_STEP_SUMMARY
+            tail -5 sustain/scout/alerts.jsonl >> $GITHUB_STEP_SUMMARY
+            echo '```' >> $GITHUB_STEP_SUMMARY
+          else
+            echo "No alerts recorded yet." >> $GITHUB_STEP_SUMMARY
+          fi
