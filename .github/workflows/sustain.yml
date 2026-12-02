@@ -1,0 +1,68 @@
+name: sustain
+
+on:
+  schedule:
+    # 每小时 UTC 整点跑一次（GitHub cron 最小间隔就是 1 小时）
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: sustain
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Runner info
+        run: |
+          echo "runner: $(uname -srm)"
+          echo "node: $(node -v)"
+          echo "cpus: $(nproc)"
+          echo "mem: $(free -m | awk '/^Mem:/{print $2}') MB"
+          echo "disk: $(df -h / | awk 'NR==2{print $4}') free"
+          echo "time: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+      - name: Probe public endpoints
+        run: |
+          node sustain/probe.mjs 2>&1 || echo "probe failed (non-fatal)"
+
+      - name: Tools selfcheck
+        run: |
+          node bin/devkit list
+          node test/smoke.js
+
+      - name: Append probe record
+        run: |
+          mkdir -p sustain/records
+          STAMP=$(date -u +%Y-%m-%dT%H)
+          echo "{\"at\":\"$(date -u +%Y-%m-%dT%H:%M:%SZ)\",\"runner\":\"$(uname -srm)\",\"node\":\"$(node -v)\",\"hour\":\"$STAMP\"}" > "sustain/records/$STAMP.json"
+          ls -la sustain/records/ | tail -5
+
+      - name: Commit records
+        run: |
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add sustain/records/ || true
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "sustain: probe $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
