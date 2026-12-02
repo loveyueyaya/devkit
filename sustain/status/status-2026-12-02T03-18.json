@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-02T03:18:10.073Z",
+  "alerts": [],
+  "data": {
+    "issue": {
+      "state": "open",
+      "comments": 1,
+      "updated": "2026-12-02T02:37:45Z",
+      "labels": []
+    },
+    "repos": {
+      "loveyueyaya/envcheck": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0
+      },
+      "loveyueyaya/devkit": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0
+      },
+      "loveyueyaya/zero-dep": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0
+      }
+    },
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "actions": {
+      "status": {
+        "ok": 0,
+        "fail": 0
+      },
+      "test": {
+        "ok": 4,
+        "fail": 0
+      },
+      "scout": {
+        "ok": 1,
+        "fail": 0
+      },
+      "sustain": {
+        "ok": 1,
+        "fail": 0
+      }
+    }
+  }
+}
