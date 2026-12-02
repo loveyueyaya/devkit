@@ -1,0 +1,22 @@
+{
+  "name": "csvq",
+  "version": "1.0.0",
+  "description": "零依赖 CSV 查询器：SELECT / WHERE / ORDER BY / LIMIT，支持 JSON 与 CSV 输出",
+  "main": "src/csvq.js",
+  "bin": {
+    "csvq": "bin/csvq"
+  },
+  "files": [
+    "bin/csvq",
+    "src/csvq.js"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": ["csv", "query", "sql", "cli", "zero-dependency"],
+  "license": "MIT",
+  "private": true
+}

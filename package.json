@@ -1,0 +1,22 @@
+{
+  "name": "devkit",
+  "version": "1.0.0",
+  "description": "零依赖 DevOps 工具箱：CSV 查询 / 日志分析 / 端口探测 / 文本差分 / 短链服务 / 任务队列",
+  "main": "bin/devkit",
+  "bin": {
+    "devkit": "bin/devkit"
+  },
+  "files": [
+    "bin/devkit",
+    "tools"
+  ],
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": ["devops", "cli", "toolbox", "zero-dependency", "csv", "log", "portscan", "diff"],
+  "license": "MIT",
+  "private": true
+}

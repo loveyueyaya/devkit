@@ -1,0 +1,106 @@
+#!/usr/bin/env node
+'use strict';
+/**
+ * logq CLI — 零依赖日志查询器
+ *
+ * 用法：
+ *   logq <file.log> [--level ERROR] [--contains str] [--since 2026-12-02T09:00] [--until ...] [--json]
+ *   cat x.log | logq - --level WARN
+ */
+const fs = require('node:fs');
+const path = require('node:path');
+const { parseLine, filterLines, aggregate, topN } = require('../src/logq.js');
+
+const USAGE = `logq — 零依赖日志查询器
+
+用法:
+  logq <file.log> [选项]
+  cat x.log | logq - [选项]
+
+选项:
+  --level <L>          级别过滤，可逗号分隔（ERROR,WARN）
+  --contains <str>     子串匹配
+  --regex <pat>        正则匹配
+  --since <time>       起始时间（ISO 或 "2026-12-02 09:00:00" 或 epoch）
+  --until <time>       结束时间
+  --stats              只输出聚合统计
+  --json               JSON 输出
+  -n <num>             只显示前 N 条
+  -h, --help           帮助
+
+示例:
+  logq app.log --level ERROR --stats
+  logq app.log --contains timeout -n 20
+  cat app.log | logq - --level ERROR,WARN --json
+`;
+
+function parseTime(s) {
+  if (!s) return undefined;
+  if (/^\d+$/.test(s)) { const n = Number(s); return n < 1e12 ? n * 1000 : n; }
+  const t = Date.parse(s.replace(' ', 'T'));
+  return Number.isNaN(t) ? undefined : t;
+}
+
+function parseArgs(argv) {
+  const o = { file: null, level: undefined, contains: undefined, regex: undefined,
+    since: undefined, until: undefined, stats: false, json: false, n: undefined, help: false };
+  const pos = [];
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (a === '-h' || a === '--help') { o.help = true; continue; }
+    if (a === '--stats') { o.stats = true; continue; }
+    if (a === '--json') { o.json = true; continue; }
+    if (a === '--level') { o.level = argv[++i]; continue; }
+    if (a === '--contains') { o.contains = argv[++i]; continue; }
+    if (a === '--regex') { o.regex = argv[++i]; continue; }
+    if (a === '--since') { o.since = parseTime(argv[++i]); continue; }
+    if (a === '--until') { o.until = parseTime(argv[++i]); continue; }
+    if (a === '-n') { o.n = parseInt(argv[++i], 10); continue; }
+    pos.push(a);
+  }
+  o.file = pos[0] || null;
+  return o;
+}
+
+function main() {
+  const o = parseArgs(process.argv.slice(2));
+  if (o.help || !o.file) { process.stdout.write(USAGE); return 0; }
+
+  let text;
+  try {
+    text = o.file === '-' ? fs.readFileSync(0, 'utf8') : fs.readFileSync(path.resolve(o.file), 'utf8');
+  } catch (e) { process.stderr.write(`logq: 无法读取 ${o.file}: ${e.message}\n`); return 1; }
+
+  const lines = text.split(/\r?\n/).filter(l => l.length > 0);
+
+  // 统计模式
+  if (o.stats) {
+    const agg = aggregate(lines);
+    if (o.json) { process.stdout.write(JSON.stringify(agg, null, 2) + '\n'); return 0; }
+    process.stdout.write(`总行数: ${agg.total}\n`);
+    process.stdout.write(`时间范围: ${agg.firstTs ? new Date(agg.firstTs).toISOString() : '-'} ~ ${agg.lastTs ? new Date(agg.lastTs).toISOString() : '-'}\n`);
+    process.stdout.write(`\n按级别:\n`);
+    for (const [k, v] of topN(agg.byLevel, 20)) process.stdout.write(`  ${String(k).padEnd(8)} ${v}\n`);
+    process.stdout.write(`\n按小时 (Top 10):\n`);
+    for (const [k, v] of topN(agg.byHour, 10)) process.stdout.write(`  ${k}  ${v}\n`);
+    return 0;
+  }
+
+  const levels = o.level ? o.level.split(',').map(s => s.trim().toUpperCase()) : undefined;
+  let out;
+  try {
+    out = filterLines(lines, { level: levels, contains: o.contains, regex: o.regex, since: o.since, until: o.until });
+  } catch (e) { process.stderr.write(`logq: 过滤失败: ${e.message}\n`); return 1; }
+
+  if (o.n && o.n > 0) out = out.slice(0, o.n);
+
+  if (o.json) {
+    process.stdout.write(JSON.stringify(out.map(l => parseLine(l)), null, 2) + '\n');
+  } else {
+    for (const l of out) process.stdout.write(l + '\n');
+    process.stderr.write(`\n匹配 ${out.length} / ${lines.length} 行\n`);
+  }
+  return 0;
+}
+
+process.exitCode = main();

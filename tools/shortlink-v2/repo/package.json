@@ -1,0 +1,22 @@
+{
+  "name": "shortlink-zero",
+  "version": "1.0.0",
+  "description": "Zero-dependency short link service built on Node.js built-in modules",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "keywords": [
+    "shortlink",
+    "short-url",
+    "zero-dependency",
+    "node"
+  ],
+  "license": "MIT"
+}

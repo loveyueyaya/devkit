@@ -1,0 +1,86 @@
+#!/usr/bin/env node
+'use strict';
+/**
+ * devkit — 零依赖 DevOps 工具箱（统一入口）
+ *
+ * 把本机产出的 7 个工具装进一个命令：
+ *   devkit csv     CSV 查询（csvq）
+ *   devkit log     日志查询（logq）
+ *   devkit port    TCP 端口探测（portscan-lite）
+ *   devkit diff    文本差分与补丁（tdiff）
+ *   devkit serve   启动短链服务（shortlink-v2）
+ *   devkit queue   任务队列状态（taskq）
+ *   devkit list    列出所有工具
+ *
+ * 零 npm 依赖，只用 Node 内置模块。
+ */
+const path = require('node:path');
+const fs = require('node:fs');
+const { spawn } = require('node:child_process');
+
+const ROOT = path.resolve(__dirname, '..');
+const TOOLS_DIR = path.join(ROOT, 'tools');
+
+const REGISTRY = {
+  csv: { dir: 'csvq', entry: 'bin/csvq', desc: 'CSV 查询器（SQL 语法）', usage: 'devkit csv <file.csv> "SELECT a WHERE b > 1"' },
+  log: { dir: 'logq', entry: 'bin/logq', desc: '日志查询器', usage: 'devkit log <file.log> --level ERROR --stats' },
+  port: { dir: 'portscan-lite', entry: 'bin/portscan-lite', desc: 'TCP 端口探测器', usage: 'devkit port <host> <start>-<end>' },
+  diff: { dir: 'burn-project/repo', entry: 'src/cli.js', desc: '文本差分与补丁', usage: 'devkit diff diff a.txt b.txt' },
+  serve: { dir: 'shortlink-v2/repo', entry: 'src/server.js', desc: '短链服务', usage: 'devkit serve [--port 3000]' },
+  queue: { dir: 'burn-project/repo', entry: 'src/worker.js', desc: '任务队列 worker', usage: 'devkit queue' },
+};
+
+function resolveTool(name) {
+  const t = REGISTRY[name];
+  if (!t) return null;
+  // 工具可能在 deliverables/ 或 tools/ 下
+  for (const base of [TOOLS_DIR, ROOT]) {
+    const p = path.join(base, t.dir, t.entry);
+    if (fs.existsSync(p)) return { ...t, path: p };
+  }
+  return null;
+}
+
+function list() {
+  console.log('devkit — 零依赖 DevOps 工具箱\n');
+  console.log('命令'.padEnd(10) + '说明'.padEnd(26) + '用法');
+  console.log('-'.repeat(90));
+  for (const [name, t] of Object.entries(REGISTRY)) {
+    const r = resolveTool(name);
+    const mark = r ? ' ' : '✗';
+    console.log((mark + ' ' + name).padEnd(10) + t.desc.padEnd(26) + t.usage);
+  }
+  console.log('\n所有工具零 npm 依赖，只用 Node 内置模块。');
+}
+
+function run(name, args) {
+  const t = resolveTool(name);
+  if (!t) {
+    console.error(`devkit: 工具 "${name}" 不存在或文件缺失`);
+    console.error(`可用: ${Object.keys(REGISTRY).join(', ')}`);
+    process.exit(1);
+  }
+  // 关键：保留调用者的 cwd（相对路径参数才有效），只把脚本路径解析成绝对路径
+  const child = spawn(process.execPath, [t.path, ...args], {
+    cwd: process.cwd(),
+    stdio: 'inherit',
+    env: process.env,
+  });
+  child.on('exit', (code) => { process.exitCode = code === null ? 1 : code; });
+  child.on('error', (e) => { console.error(`devkit: 启动失败 ${e.message}`); process.exitCode = 1; });
+}
+
+function main() {
+  const [cmd, ...rest] = process.argv.slice(2);
+  if (!cmd || cmd === '-h' || cmd === '--help' || cmd === 'list') { list(); return 0; }
+  if (cmd === '--version' || cmd === '-V') { console.log('devkit 1.0.0'); return 0; }
+  if (!REGISTRY[cmd]) {
+    console.error(`devkit: 未知命令 "${cmd}"\n`);
+    list();
+    return 1;
+  }
+  run(cmd, rest);
+  return 0;
+}
+
+process.exitCode = main();

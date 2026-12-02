@@ -1,0 +1,14 @@
+{
+  "name": "tdiff",
+  "version": "1.0.0",
+  "description": "Zero-dependency text diff tool using Myers algorithm",
+  "private": true,
+  "bin": {
+    "tdiff": "src/cli.js"
+  },
+  "scripts": {
+    "diff": "node src/cli.js diff",
+    "patch": "node src/cli.js patch"
+  },
+  "license": "MIT"
+}

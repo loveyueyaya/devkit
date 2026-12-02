@@ -1,0 +1,19 @@
+{
+  "name": "portscan-lite",
+  "version": "1.0.0",
+  "description": "零依赖 TCP 端口探测器：并发扫描、服务识别、JSON 输出",
+  "main": "src/portscan.js",
+  "bin": {
+    "portscan-lite": "bin/portscan-lite"
+  },
+  "files": [
+    "bin/portscan-lite",
+    "src/portscan.js"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": ["portscan", "tcp", "network", "cli", "zero-dependency"],
+  "license": "MIT",
+  "private": true
+}

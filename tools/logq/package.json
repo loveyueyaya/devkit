@@ -1,0 +1,1 @@
+﻿{"name":"logq","version":"1.0.0","description":"零依赖日志查询器","main":"src/logq.js","bin":{"logq":"bin/logq"},"files":["bin/logq","src/logq.js"],"engines":{"node":">=14"},"keywords":["log","cli","zero-dependency"],"license":"MIT","private":true}

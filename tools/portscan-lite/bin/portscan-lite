@@ -1,0 +1,101 @@
+#!/usr/bin/env node
+'use strict';
+/**
+ * portscan-lite CLI — 零依赖 TCP 端口探测
+ *
+ * 用法：
+ *   portscan-lite <host> <start>-<end> [--timeout 500] [--concurrency 100] [--json]
+ *   portscan-lite 127.0.0.1 1-1000
+ */
+const { scanRange, SERVICE_NAMES } = require('../src/portscan.js');
+
+const USAGE = `portscan-lite — 零依赖 TCP 端口探测器
+
+用法:
+  portscan-lite <host> <start>-<end> [选项]
+  portscan-lite <host> 80,443,8080
+
+选项:
+  --timeout <ms>        单端口超时，默认 500
+  --concurrency <n>     并发数，默认 100
+  --json                JSON 输出
+  --all                 显示关闭的端口
+  -h, --help            帮助
+
+示例:
+  portscan-lite 127.0.0.1 1-1000
+  portscan-lite example.com 80,443,8080 --json
+  portscan-lite 192.168.1.1 1-65535 --concurrency 500 --timeout 300
+`;
+
+function parseArgs(argv) {
+  const o = { host: null, ports: [], timeout: 500, concurrency: 100, json: false, all: false, help: false };
+  const pos = [];
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (a === '-h' || a === '--help') { o.help = true; continue; }
+    if (a === '--json') { o.json = true; continue; }
+    if (a === '--all') { o.all = true; continue; }
+    if (a === '--timeout') { o.timeout = parseInt(argv[++i], 10) || 500; continue; }
+    if (a === '--concurrency') { o.concurrency = parseInt(argv[++i], 10) || 100; continue; }
+    pos.push(a);
+  }
+  o.host = pos[0] || null;
+  const spec = pos[1] || '';
+  if (spec.includes(',')) {
+    o.ports = spec.split(',').map(s => parseInt(s.trim(), 10)).filter(n => Number.isInteger(n) && n > 0 && n < 65536);
+  } else if (spec.includes('-')) {
+    const [a, b] = spec.split('-').map(s => parseInt(s.trim(), 10));
+    if (Number.isInteger(a) && Number.isInteger(b) && a > 0 && b <= 65535 && a <= b) {
+      for (let p = a; p <= b; p++) o.ports.push(p);
+    }
+  } else {
+    const n = parseInt(spec, 10);
+    if (Number.isInteger(n) && n > 0 && n < 65536) o.ports = [n];
+  }
+  return o;
+}
+
+async function main() {
+  const o = parseArgs(process.argv.slice(2));
+  if (o.help || !o.host || o.ports.length === 0) { process.stdout.write(USAGE); return 0; }
+
+  const start = o.ports[0], end = o.ports[o.ports.length - 1];
+  process.stderr.write(`扫描 ${o.host} 端口 ${start}-${end}（共 ${o.ports.length} 个，并发 ${o.concurrency}，超时 ${o.timeout}ms）...\n`);
+
+  const t0 = Date.now();
+  let lastPct = -1;
+  const results = await scanRange(o.host, start, end, {
+    timeoutMs: o.timeout,
+    concurrency: o.concurrency,
+    onProgress: (done, total) => {
+      const pct = Math.floor(done / total * 10) * 10;
+      if (pct !== lastPct) { lastPct = pct; process.stderr.write(`  ${pct}%\n`); }
+    },
+  });
+  const ms = Date.now() - t0;
+
+  const open = results.filter(r => r.open);
+  const shown = o.all ? results : open;
+
+  if (o.json) {
+    process.stdout.write(JSON.stringify({ host: o.host, scanned: results.length, open: open.length, elapsedMs: ms, ports: shown }, null, 2) + '\n');
+    return 0;
+  }
+
+  process.stdout.write(`\n${o.host} 开放端口 (${open.length}/${results.length})  耗时 ${ms}ms\n`);
+  process.stdout.write('PORT      SERVICE           LATENCY\n');
+  process.stdout.write('--------  ----------------  --------\n');
+  for (const r of shown) {
+    const svc = r.service || SERVICE_NAMES[r.port] || '-';
+    process.stdout.write(
+      String(r.port).padEnd(10) + String(svc).padEnd(18) + (r.open ? `${r.latencyMs}ms` : 'closed') + '\n'
+    );
+  }
+  return 0;
+}
+
+main().then(() => { process.exitCode = 0; }).catch(e => {
+  process.stderr.write(`portscan-lite: ${e.message}\n`);
+  process.exitCode = 1;
+});

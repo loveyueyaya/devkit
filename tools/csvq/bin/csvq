@@ -1,0 +1,95 @@
+#!/usr/bin/env node
+'use strict';
+/**
+ * csvq CLI — 零依赖 CSV 查询器
+ *
+ * 用法：
+ *   csvq <file.csv> "SELECT a,b WHERE c > 30 ORDER BY d DESC LIMIT 5"
+ *   csvq <file.csv> "SELECT *" --json
+ *   cat x.csv | csvq - "SELECT name" --csv
+ */
+const fs = require('node:fs');
+const path = require('node:path');
+const { parseCsv, parseQuery, applyQuery, toCsv, toJson } = require('../src/csvq.js');
+
+const USAGE = `csvq — 零依赖 CSV 查询器
+
+用法:
+  csvq <file.csv> "<query>" [--json|--csv] [--header]
+  cat x.csv | csvq - "<query>" --json
+
+查询语法:
+  SELECT col1,col2 | SELECT *
+  WHERE col > 30     (支持 > < = != >= <= contains)
+  ORDER BY col [DESC]
+  LIMIT n
+
+示例:
+  csvq data.csv "SELECT name,age WHERE age > 30 ORDER BY age DESC LIMIT 5"
+  csvq data.csv "SELECT * WHERE city contains 北京" --json
+`;
+
+function parseArgs(argv) {
+  const out = { file: null, query: null, json: false, csv: false, help: false };
+  const rest = [];
+  for (const a of argv) {
+    if (a === '-h' || a === '--help') { out.help = true; continue; }
+    if (a === '--json') { out.json = true; continue; }
+    if (a === '--csv') { out.csv = true; continue; }
+    rest.push(a);
+  }
+  out.file = rest[0] || null;
+  out.query = rest[1] || 'SELECT *';
+  return out;
+}
+
+function main() {
+  const args = parseArgs(process.argv.slice(2));
+  if (args.help || !args.file) { process.stdout.write(USAGE); return 0; }
+
+  let text;
+  try {
+    text = args.file === '-' ? fs.readFileSync(0, 'utf8') : fs.readFileSync(path.resolve(args.file), 'utf8');
+  } catch (e) {
+    process.stderr.write(`csvq: 无法读取 ${args.file}: ${e.message}\n`);
+    return 1;
+  }
+
+  let table, query;
+  try { table = parseCsv(text); } catch (e) { process.stderr.write(`csvq: CSV 解析失败: ${e.message}\n`); return 1; }
+  if (!table.headers || table.headers.length === 0) { process.stderr.write('csvq: CSV 为空\n'); return 1; }
+
+  try { query = parseQuery(args.query); } catch (e) { process.stderr.write(`csvq: 查询解析失败: ${e.message}\n`); return 1; }
+
+  // SELECT * 兜底：把 columns 里的 " FROM ..." 剥掉
+  if (Array.isArray(query.columns) && query.columns.length === 1 && typeof query.columns[0] === 'string') {
+    const c = query.columns[0];
+    if (c === '*' || /^\*\s+FROM/i.test(c)) query.columns = ['*'];
+    else query.columns = query.columns.map(x => String(x).replace(/\s+FROM\s+.*$/i, '').trim()).filter(Boolean);
+  }
+
+  let rows;
+  try { rows = applyQuery(table, query); } catch (e) { process.stderr.write(`csvq: 执行失败: ${e.message}\n`); return 1; }
+  if (!rows || rows.length === 0) { process.stderr.write('csvq: 无结果\n'); return 0; }
+
+  const header = rows[0];
+  const body = rows.slice(1);
+
+  if (args.json) {
+    const obj = toJson({ headers: header }, body);
+    process.stdout.write(JSON.stringify(obj, null, 2) + '\n');
+  } else if (args.csv) {
+    process.stdout.write(toCsv(rows) + (toCsv(rows).endsWith('\n') ? '' : '\n'));
+  } else {
+    // 对齐表格
+    const widths = header.map((h, i) => Math.max(String(h).length, ...body.map(r => String(r[i] ?? '').length)));
+    const line = (r) => r.map((c, i) => String(c ?? '').padEnd(widths[i])).join('  ');
+    process.stdout.write(line(header) + '\n');
+    process.stdout.write(widths.map(w => '-'.repeat(w)).join('  ') + '\n');
+    for (const r of body) process.stdout.write(line(r) + '\n');
+    process.stdout.write(`\n(${body.length} 行)\n`);
+  }
+  return 0;
+}
+
+process.exitCode = main();
