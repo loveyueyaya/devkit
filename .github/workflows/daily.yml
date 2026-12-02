@@ -1,0 +1,51 @@
+name: daily-selfcheck
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: run selfcheck
+        run: |
+          mkdir -p reports
+          {
+            echo "# selfcheck report"
+            echo ""
+            echo "time: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "runner: $(uname -srm)"
+            echo "node: $(node -v)"
+            echo ""
+            echo "## tools"
+            echo ""
+            echo '```'
+            node bin/devkit list 2>&1 || echo "list failed"
+            echo '```'
+            echo ""
+            echo "## smoke test"
+            echo ""
+            echo '```'
+            node test/smoke.js 2>&1 || echo "smoke failed"
+            echo '```'
+          } > reports/latest.md
+          cat reports/latest.md
+
+      - name: upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: selfcheck-report
+          path: reports/latest.md
+          retention-days: 30

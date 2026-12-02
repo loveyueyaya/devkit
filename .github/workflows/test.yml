@@ -1,0 +1,58 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: environment
+        run: |
+          node -v
+          npm -v
+          uname -a
+
+      - name: verify zero dependencies
+        run: |
+          if [ -d node_modules ]; then
+            echo "::error::node_modules exists - dependency found"
+            exit 1
+          fi
+          echo "OK: no dependencies"
+
+      - name: list tools
+        run: node bin/devkit list
+
+      - name: smoke test
+        run: node test/smoke.js
+
+      - name: syntax check all js
+        run: |
+          fail=0
+          for f in $(find . -name '*.js' -not -path './node_modules/*'); do
+            if ! node --check "$f"; then
+              echo "::error::syntax error in $f"
+              fail=1
+            fi
+          done
+          exit $fail
+
+      - name: code stats
+        run: |
+          echo "files: $(find . -type f \( -name '*.js' -o -name '*.json' -o -name '*.md' \) | wc -l)"
+          echo "lines: $(find . -type f \( -name '*.js' -o -name '*.json' -o -name '*.md' \) -exec cat {} + | wc -l)"
