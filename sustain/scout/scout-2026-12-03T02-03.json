@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-03T02:03:16.437Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 3,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6115,
+          "title": "[Bounty] Answer the 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6115"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6114,
+          "title": "[Bounty] Answer the 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6114"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6113,
+          "title": "[Bounty] Answer the 3 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6113"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 12,
+      "real": 12,
+      "actionable": 3
+    }
+  }
+}
