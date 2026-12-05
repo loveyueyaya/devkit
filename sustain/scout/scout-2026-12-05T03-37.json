@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-05T03:37:49.971Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 8,
+      "items": [
+        {
+          "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+          "number": 131,
+          "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation i",
+          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131"
+        },
+        {
+          "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+          "number": 130,
+          "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative sli",
+          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130"
+        },
+        {
+          "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+          "number": 129,
+          "title": "[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/led",
+          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129"
+        },
+        {
+          "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+          "number": 128,
+          "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetr",
+          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128"
+        },
+        {
+          "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+          "number": 127,
+          "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC",
+          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 20,
+      "real": 20,
+      "actionable": 8
+    }
+  }
+}
