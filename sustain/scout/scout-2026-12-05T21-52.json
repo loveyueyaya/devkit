@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-05T21:52:16.657Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 15,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6264,
+          "title": "[Bounty] `because file files` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6264"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6263,
+          "title": "[Bounty] `connection distinguish openssh` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6263"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6262,
+          "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6262"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6261,
+          "title": "[Bounty] `distinguish files read-only` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6261"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6260,
+          "title": "[Bounty] `checks` — answer 3 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6260"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 28,
+      "real": 28,
+      "actionable": 15
+    }
+  }
+}
