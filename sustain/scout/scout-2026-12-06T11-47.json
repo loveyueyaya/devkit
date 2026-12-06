@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-06T11:47:49.791Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 17,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4421,
+          "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4422,
+          "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4420,
+          "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420"
+        },
+        {
+          "repo": "siccfo/sic-escrow",
+          "number": 3,
+          "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+          "url": "https://github.com/siccfo/sic-escrow/issues/3"
+        },
+        {
+          "repo": "siccfo/sic-escrow",
+          "number": 2,
+          "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+          "url": "https://github.com/siccfo/sic-escrow/issues/2"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 24,
+      "real": 24,
+      "actionable": 17
+    }
+  }
+}
