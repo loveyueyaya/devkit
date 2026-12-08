@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-08T02:56:38.077Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 10,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6447,
+          "title": "[Bounty] `dry files rsync run` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6446,
+          "title": "[Bounty] `hard media migration` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6445,
+          "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6444,
+          "title": "[Bounty] `failure report validation` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6443,
+          "title": "[Bounty] `mcp parse response unable` — answer 3 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6443"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 19,
+      "real": 19,
+      "actionable": 10
+    }
+  }
+}
