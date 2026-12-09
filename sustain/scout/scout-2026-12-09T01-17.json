@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-09T01:17:24.810Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 8,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6515,
+          "title": "[Bounty] `against export files verified` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6515"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6514,
+          "title": "[Bounty] `container independently verified` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6514"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6513,
+          "title": "[Bounty] `rescanseries sonarr verify` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6513"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6512,
+          "title": "[Bounty] `current incomplete torrent` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6512"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6511,
+          "title": "[Bounty] `checks container filesystem` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6511"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 46,
+      "real": 30,
+      "actionable": 8
+    }
+  }
+}
