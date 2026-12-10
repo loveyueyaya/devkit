@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-10T22:30:26.832Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 15,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4428,
+          "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428"
+        },
+        {
+          "repo": "fitzss/gh-bills",
+          "number": 4,
+          "title": "[gb_mt_gh_bills_badge] Add gh bills badge subcommand printing live GitBills Mark",
+          "url": "https://github.com/fitzss/gh-bills/issues/4"
+        },
+        {
+          "repo": "fitzss/gitbills",
+          "number": 45,
+          "title": "[gb_mt_js_fixture_guard] Detect package.json test:specs scripts & guard against ",
+          "url": "https://github.com/fitzss/gitbills/issues/45"
+        },
+        {
+          "repo": "fitzss/gitbills",
+          "number": 44,
+          "title": "[gb_mt_python_mypy_detect] Detect Python static typing tests (# type: ignore / m",
+          "url": "https://github.com/fitzss/gitbills/issues/44"
+        },
+        {
+          "repo": "fitzss/gitbills",
+          "number": 43,
+          "title": "[gb_mt_rust_cfg_feature] Auto-detect Rust #[cfg(feature = \"...\")] gates in touch",
+          "url": "https://github.com/fitzss/gitbills/issues/43"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 29,
+      "real": 29,
+      "actionable": 15
+    }
+  }
+}
