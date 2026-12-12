@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-12T22:00:18.779Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 10,
+      "items": [
+        {
+          "repo": "bshelby88/raen-bounties",
+          "number": 38,
+          "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in",
+          "url": "https://github.com/bshelby88/raen-bounties/issues/38"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4432,
+          "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4433,
+          "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4431,
+          "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431"
+        },
+        {
+          "repo": "siccfo/sic-escrow",
+          "number": 26,
+          "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ",
+          "url": "https://github.com/siccfo/sic-escrow/issues/26"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 20,
+      "real": 20,
+      "actionable": 10
+    }
+  }
+}
