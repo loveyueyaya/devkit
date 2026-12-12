@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-12T01:49:10.121Z",
+  "alerts": [
+    {
+      "type": "ISSUE_REPLY",
+      "count": 5,
+      "from": [
+        "Ashutosh601",
+        "ietuday",
+        "kleitonbernardino-lab",
+        "lizhu2225",
+        "lizhu2225"
+      ],
+      "preview": [
+        "Hi, I'm interested in fixing this issue and adding regression tests for invalid currency inputs. Could you confirm whether this issue is eligible for a paid fix bounty, the expected reward, and whethe",
+        "I've prepared a fix for this issue covering both currency validation and direct asset lookup, along with regression tests for malformed inputs.\n\nThe SDK-core test suite passed all 1,464 tests, and bot",
+        "Hi @dudo50 @paraspell,\n\nI have completed the investigation and verified reproduction of this issue.\n\n### Reproduction & Root Cause\nWhen currency is passed as \null, undefined, a non-object primitive, o",
+        "Opened #2751 for this.\n\nOne correction to the analysis above: `createTransfer` does call `validateCurrency` before `api.init` (`src/transfer/createTransfer.ts:124`), and `resolveTransferParams` is onl",
+        "#2751 was closed because the issue was not reserved first, so I would like to ask for\nthe reservation instead of opening another PR unannounced.\n\nWhat I have already written and tested against this is"
+      ]
+    }
+  ],
+  "data": {
+    "issue": {
+      "state": "open",
+      "comments": 6,
+      "updated": "2026-12-04T11:22:08Z",
+      "labels": []
+    },
+    "repos": {
+      "loveyueyaya/envcheck": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0
+      },
+      "loveyueyaya/devkit": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0
+      },
+      "loveyueyaya/zero-dep": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 0
+      }
+    },
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "actions": {
+      "status": {
+        "ok": 4,
+        "fail": 0
+      },
+      "sustain": {
+        "ok": 5,
+        "fail": 0
+      },
+      "daily-selfcheck": {
+        "ok": 3,
+        "fail": 0
+      },
+      "test": {
+        "ok": 3,
+        "fail": 0
+      },
+      "scout": {
+        "ok": 4,
+        "fail": 0
+      }
+    }
+  }
+}
