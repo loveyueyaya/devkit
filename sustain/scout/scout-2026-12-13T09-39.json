@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-13T09:39:05.057Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 6,
+      "items": [
+        {
+          "repo": "bshelby88/raen-bounties",
+          "number": 38,
+          "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in",
+          "url": "https://github.com/bshelby88/raen-bounties/issues/38"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4432,
+          "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4433,
+          "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4431,
+          "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6625,
+          "title": "[Bounty] `assistant installed python` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 15,
+      "real": 15,
+      "actionable": 6
+    }
+  }
+}
