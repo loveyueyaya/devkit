@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-16T23:59:02.935Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 16,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4482,
+          "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4481,
+          "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: par",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4480,
+          "title": "[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore Ope",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4480"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4478,
+          "title": "[Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4478"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4479,
+          "title": "[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4479"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 125,
+      "real": 30,
+      "actionable": 16
+    }
+  }
+}
