@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-16T17:55:17.573Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 8,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6777,
+          "title": "[Bounty] `argument rejected schema` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6777"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4444,
+          "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOU",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4444"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4440,
+          "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4438,
+          "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bount",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4438"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4439,
+          "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4439"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 38,
+      "real": 30,
+      "actionable": 8
+    }
+  }
+}
