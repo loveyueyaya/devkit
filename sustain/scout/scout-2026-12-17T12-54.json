@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-17T12:54:03.314Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 17,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4506,
+          "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUN",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4505,
+          "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUN",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4504,
+          "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUN",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4503,
+          "title": "[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUN",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4502,
+          "title": "[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 154,
+      "real": 30,
+      "actionable": 17
+    }
+  }
+}
