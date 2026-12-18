@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-18T02:13:26.396Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 18,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4519,
+          "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4518,
+          "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4517,
+          "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNT",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4516,
+          "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUN",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4515,
+          "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go pa",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 43,
+      "real": 30,
+      "actionable": 18
+    }
+  }
+}
