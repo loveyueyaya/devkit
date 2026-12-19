@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-19T04:59:58.605Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 5,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4528,
+          "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: par",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4527,
+          "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4525,
+          "title": "[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4526,
+          "title": "[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore Ope",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6861,
+          "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 10,
+      "real": 10,
+      "actionable": 5
+    }
+  }
+}
