@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-20T01:51:46.322Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 1,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6865,
+          "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 3,
+      "real": 3,
+      "actionable": 1
+    }
+  }
+}
