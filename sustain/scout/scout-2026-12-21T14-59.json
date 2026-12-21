@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T14:59:20.987Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 3,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4536,
+          "title": "[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6869,
+          "title": "[Bounty] `available command portable preserves` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6869"
+        },
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6868,
+          "title": "[Bounty] `way` — answer 3 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6868"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 18,
+      "real": 18,
+      "actionable": 3
+    }
+  }
+}
