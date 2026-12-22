@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-22T23:50:22.249Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 2,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 6900,
+          "title": "[Bounty] `pdf powershell project way` — answer 2 linked question(s)",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6900"
+        },
+        {
+          "repo": "dmarzzz/bounty-flagstem",
+          "number": 5,
+          "title": "[options] Restrict an option to a set of choices ($5 bounty)",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/issues/5"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 64,
+      "real": 30,
+      "actionable": 2
+    }
+  }
+}
