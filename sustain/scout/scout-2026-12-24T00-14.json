@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-24T00:14:09.033Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 18,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4555,
+          "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bount",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4554,
+          "title": "[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) de",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4553,
+          "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1743 — [BOUNTY][Docs] Italian (it) Getting S",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4553"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4552,
+          "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar)",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4550,
+          "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 — [BOUNTY][Docs] 日本語翻訳 docs/mc",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 62,
+      "real": 30,
+      "actionable": 18
+    }
+  }
+}
