@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-26T18:01:50.023Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 17,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4582,
+          "title": "[Bounty] [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/N",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4582"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4581,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — ba",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4581"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4580,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mi",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4580"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4579,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — th",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4579"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4578,
+          "title": "[Bounty] [BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting wa",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4578"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 54,
+      "real": 30,
+      "actionable": 17
+    }
+  }
+}
