@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-26T05:44:03.562Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 6,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4566,
+          "title": "[Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4566"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4564,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4564"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4565,
+          "title": "[Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-St",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4563,
+          "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [We",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4562,
+          "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ke",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 27,
+      "real": 27,
+      "actionable": 6
+    }
+  }
+}
