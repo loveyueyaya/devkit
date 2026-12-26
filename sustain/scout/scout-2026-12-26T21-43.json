@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-26T21:43:07.520Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 13,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4585,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4585"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4586,
+          "title": "[Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4583,
+          "title": "[Bounty] [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed est",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4583"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4584,
+          "title": "[Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4584"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4582,
+          "title": "[Bounty] [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/N",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4582"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 65,
+      "real": 30,
+      "actionable": 13
+    }
+  }
+}
