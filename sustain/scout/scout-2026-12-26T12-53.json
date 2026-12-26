@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-26T12:53:17.547Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 12,
+      "items": [
+        {
+          "repo": "Ikalus1988/MisakaNet",
+          "number": 7059,
+          "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + ",
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/7059"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4574,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.l",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4574"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4573,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — de",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4573"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4571,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range t",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4571"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4572,
+          "title": "[Bounty] [BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnabl",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4572"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 42,
+      "real": 30,
+      "actionable": 12
+    }
+  }
+}
