@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-27T01:27:00.544Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 9,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4591,
+          "title": "[Bounty] [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC ",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4591"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4590,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4590"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4589,
+          "title": "[Bounty] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4588,
+          "title": "[Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] So",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4587,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — IS",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4587"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 65,
+      "real": 30,
+      "actionable": 9
+    }
+  }
+}
