@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-27T08:44:21.639Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 13,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4604,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — ra",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4604"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4603,
+          "title": "[Bounty] [BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4603"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4602,
+          "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-inges",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4602"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4601,
+          "title": "[Bounty] [BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4601"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4600,
+          "title": "[Bounty] [BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4600"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 94,
+      "real": 30,
+      "actionable": 13
+    }
+  }
+}
