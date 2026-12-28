@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-28T18:56:54.037Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 6,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4623,
+          "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-inges",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4623"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4619,
+          "title": "[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4618,
+          "title": "[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4617,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tu",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4617"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4616,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Py",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4616"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 86,
+      "real": 30,
+      "actionable": 6
+    }
+  }
+}
