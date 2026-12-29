@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-29T02:21:33.015Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 14,
+      "items": [
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4637,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — fi",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4635,
+          "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] K",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4636,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutor",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4634,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — de",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634"
+        },
+        {
+          "repo": "zhangjiayang6835-cyber/bounty-plaza",
+          "number": 4633,
+          "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Pyt",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 47,
+      "real": 17,
+      "actionable": 14
+    }
+  }
+}
