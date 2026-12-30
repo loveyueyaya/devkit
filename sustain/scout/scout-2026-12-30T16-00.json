@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-30T16:00:38.382Z",
+  "alerts": [
+    {
+      "type": "GITHUB_ACTIONABLE",
+      "count": 1,
+      "items": [
+        {
+          "repo": "zen8labs/Credenza",
+          "number": 4,
+          "title": "[Bounty $0] List GameCube .dol homebrew in the library",
+          "url": "https://github.com/zen8labs/Credenza/issues/4"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "wallet": {
+      "address": "0xe746a5750d508c8dc90151cc1de0543ebc9b0e71",
+      "eth": 0
+    },
+    "sherlock": {
+      "running": 0,
+      "total": 0
+    },
+    "algora": {
+      "count": 0
+    },
+    "github": {
+      "total": 6,
+      "real": 3,
+      "actionable": 1
+    }
+  }
+}
